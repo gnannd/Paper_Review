@@ -4,12 +4,15 @@
 ![GitHub closed issues](https://img.shields.io/github/issues-closed/gnannd/Paper_Review?color=yellow)
 ![GitHub last commit](https://img.shields.io/github/last-commit/gnannd/Paper_Review?color=red)
 
-해당 레포는 읽을 논문들을 리스트업하고, 읽은 논문을 저만의 방식으로 요약-정리 배우고 느낀 점을 기록합니다.
-연구자로서의 역량을 키우는데에 목적이 있습니다.
-읽을 논문이랑 읽은 논문은 [Issues Tab](https://github.com/gnannd/Paper_Review/issues)에서 확인 가능합니다.
-어떤 comment든 언제나 환영합니다.
+- 해당 레포는 읽을 논문들을 리스트업하고, 읽은 논문을 저만의 방식으로 요약-정리 배우고 느낀 점을 기록합니다.
+- 연구자로서의 역량을 키우는데에 목적이 있습니다.
+- 읽을 논문이랑 읽은 논문은 [Issues Tab](https://github.com/gnannd/Paper_Review/issues)에서 확인 가능합니다.
+- 어떤 comment든 언제나 환영합니다.
 
 # 📑 Review Form
+- 
+-
+- 용어 정리 -> [용어 정리](https://github.com/gnannd/Paper_Review/issues)
 
 # 📖 paper list
 - ### security
