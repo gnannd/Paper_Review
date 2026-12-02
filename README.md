@@ -9,7 +9,7 @@
 - 읽을 논문이랑 읽은 논문은 [Issues Tab](https://github.com/gnannd/Paper_Review/issues)에서 확인 가능합니다.
 - 어떤 comment든 언제나 환영합니다.
 
-##
+
 
 - [리뷰 형식](./ISSUE_TEMPLATE/paper-review-template.md)
 - [용어 정리](./words.md)
