@@ -12,7 +12,7 @@
 # 📑 Review Form
 - 
 -
-- 용어 정리 -> [용어 정리](https://github.com/gnannd/Paper_Review/issues)
+- 용어 정리 -> [용어 정리](https://github.com/gnannd/Paper_Review/words.md)
 
 # 📖 paper list
 - ### security
