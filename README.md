@@ -1,4 +1,5 @@
 # 📝 Paper_Review
 
-![https://shields.io](https://img.shields.io/badge/-you_like-blue)
-
+![GitHub issues](https://shields.io/gnannd/Paper_Review)
+![GitHub closed issues](https://shields.io)
+![GitHub last commit](https://shields.io)
