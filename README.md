@@ -11,7 +11,7 @@
 
 
 
-- [리뷰 형식](./ISSUE_TEMPLATE/paper-review-template.md)
+- [리뷰 형식](././github/ISSUE_TEMPLATE/paper-review-template.md)
 - [용어 정리](./words.md)
 
 # 📖 paper list
