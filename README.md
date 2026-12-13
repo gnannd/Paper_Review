@@ -20,6 +20,8 @@
 
   - #### d
     - [Veriflood Attack: Exploiting Mandatory CAPTCHA Verification Into a Flooding Primitive](https://github.com/gnannd/Paper_Review/issues/4)
+  - #### a
+    - [A domain-specific knowledge graph for reasoning over AI security threats and defenses](https://github.com/gnannd/Paper_Review/issues/5)
 
 
 
