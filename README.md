@@ -18,5 +18,8 @@
 - ### security
   - #### adversial
 
+  - ####
+    - Veriflood Attack: Exploiting Mandatory CAPTCHA Verification Into a Flooding Primitive
+
 
 
