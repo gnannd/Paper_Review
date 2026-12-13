@@ -19,7 +19,7 @@
   - #### adversial
 
   - #### d
-    - Veriflood Attack: Exploiting Mandatory CAPTCHA Verification Into a Flooding Primitive
+    - [Veriflood Attack: Exploiting Mandatory CAPTCHA Verification Into a Flooding Primitive](https://github.com/gnannd/Paper Review/issues/Veriflood Attack: Exploiting Mandatory CAPTCHA Verification Into a Flooding Primitive)
 
 
 
