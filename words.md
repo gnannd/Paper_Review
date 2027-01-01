@@ -1,3 +1,19 @@
 # 용어 정리
-- network
-- AI
+-  pervasive : 널리퍼진
+-  articulate : 분명하게 한다
+-  apparent : 분명한
+-  foster : 촉진하다, 육성하다
+-  inherent : 고유의, 내재적
+-  infancy : 초기 단계
+-  unheed : 간과된
+-  sought : 탐색하다
+-  fragmented : 파편화 된
+-  lexicon : 용어 사전
+-  Mitigation : 완화
+-  Symposium : 학술대회
+-  novel: 참신한, 새로운
+-  robust : 강력한
+-  leverage : 활용하다
+-  benign : 정상적
+-  varinat : 변종,바이러스
+-  
